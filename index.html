@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="splash">
+        <span class="name">Start Game</span>
+    </div>
+    <div class="container">
+        <div class="game-info">
+            <div class="hello">Hello : <span></span></div>
+            <div class="tries">Wrong attempts : <span>0</span></div>
+            </div>
+        <div class="boxs">
+            <div class="the-box" data-car="car-1">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/991847517945090461.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-1">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/991847517945090461.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-2">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/1003317623246191009.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-2">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/1003317623246191009.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-3">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/1041457482569682631.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-3">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/1041457482569682631.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-4">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/383650462027653488.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-4">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/383650462027653488.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-5">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/500603314850191192.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-5">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/500603314850191192.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-6">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/560205641165724309.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-6">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/560205641165724309.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-7">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/717339046932892657.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-7">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/717339046932892657.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-8">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/891783163894871043.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-8">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/891783163894871043.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-9">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/955185402229408462.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-9">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/955185402229408462.jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-10">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/To find pictures of various types of cars, check….jpg" alt=""></div>
+            </div>
+            <div class="the-box" data-car="car-10">
+                <div class="front"><img src="The-Images/Neon Wave Effect Background.jpg" alt=""></div>
+                <div class="back"><img src="The-Images/To find pictures of various types of cars, check….jpg" alt=""></div>
+            </div>
+        </div>
+        <audio src="sounds/meldix-success-340660.mp3" preload="auto" id="success"></audio>
+        <audio src="sounds/unsuccessful-tune-stereo-blend.mp3" preload="auto" id="fail"></audio>
+    </div>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
